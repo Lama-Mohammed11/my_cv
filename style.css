@@ -1,0 +1,349 @@
+/* General Styles */
+body {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #FFF5F5; /* Light pink background */
+    color: #555;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Language Switcher */
+.language-switcher {
+    text-align: right;
+    padding: 10px;
+}
+
+.language-switcher button {
+    background: #FFD1DC; /* Pastel pink */
+    border: none;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin: 0 5px;
+    color: #555;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    transition: background 0.3s ease;
+}
+
+.language-switcher button:hover {
+    background: #FFB6C1; /* Slightly darker pastel pink */
+}
+
+/* Header */
+header {
+    padding: 40px 20px;
+    background: #FFF5F5; /* Light pink */
+}
+
+header h1 {
+    font-family: 'Indie Flower', cursive;
+    font-size: 2.5rem; /* Adjusted for smaller screens */
+    color: #FF69B4; /* Bright pink */
+    margin: 0;
+}
+
+header p {
+    font-size: 1.1rem; /* Adjusted for smaller screens */
+    color: #777;
+}
+
+/* Navigation Header */
+.glass-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 0 0 1rem 1rem;
+    padding: 1rem;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.language-switcher {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.language-switcher button {
+    background: none;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.language-switcher button:hover {
+    color: var(--accent-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* Sections */
+section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.8rem; /* Adjusted for smaller screens */
+    color: #FF69B4; /* Bright pink */
+    margin: 0 0 10px 0;
+}
+
+section p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Skills List */
+.skills ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #F0F8FF; /* Pastel light blue */
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 10px;
+    color: #555;
+}
+
+/* Contact Section */
+.contact-info {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.info-item i {
+    margin-right: 10px;
+    color: #FF69B4; /* Bright pink */
+}
+
+.info-item span {
+    font-size: 1rem;
+    color: #555;
+}
+
+.info-item a {
+    color: #FF69B4; /* Bright pink */
+    text-decoration: none;
+}
+
+.info-item a:hover {
+    text-decoration: underline;
+}
+
+/* Email Icon */
+.email-icon {
+    display: inline-block;
+    margin-right: 10px;
+    color: #FF69B4; /* Bright pink */
+    transition: transform 0.3s ease;
+}
+
+.email-icon:hover {
+    transform: scale(1.2); /* Enlarge on hover */
+}
+
+/* Extra Info Section */
+.extra-info {
+    position: relative;
+    margin-top: 20px;
+}
+
+.extra-info-icon {
+    cursor: pointer;
+    font-size: 2rem;
+    color: #FF69B4; /* Bright pink */
+    transition: transform 0.3s ease;
+}
+
+.extra-info-icon:hover {
+    transform: scale(1.2); /* Enlarge on hover */
+}
+
+.extra-info-content {
+    display: none; /* Hidden by default */
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+    text-align: left;
+}
+
+.extra-info-content h3 {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.5rem;
+    color: #FF69B4; /* Bright pink */
+    margin: 0 0 10px 0;
+}
+
+.extra-info-content ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.extra-info-content li {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #555;
+}
+
+.extra-info-content a {
+    color: #FF69B4; /* Bright pink */
+    text-decoration: none;
+}
+
+.extra-info-content a:hover {
+    text-decoration: underline;
+}
+
+/* Cute Animations */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.cute-element {
+    animation: bounce 1s infinite;
+    display: inline-block;
+}
+
+/* RTL Styles */
+body[dir="rtl"] {
+    text-align: right;
+    font-family: 'Nunito', sans-serif;
+}
+
+body[dir="rtl"] .language-switcher {
+    text-align: left;
+}
+
+body[dir="rtl"] .contact-info {
+    text-align: right;
+}
+
+body[dir="rtl"] .extra-info-content {
+    text-align: right;
+}
+
+/* RTL support for nav */
+body[dir="rtl"] .nav-header {
+    flex-direction: row-reverse;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem; /* Smaller font size for mobile */
+    }
+
+    header p {
+        font-size: 1rem; /* Smaller font size for mobile */
+    }
+
+    section h2 {
+        font-size: 1.5rem; /* Smaller font size for mobile */
+    }
+
+    .info-item {
+        flex-direction: column; /* Stack icon and text vertically on small screens */
+        align-items: flex-start;
+    }
+
+    .info-item i {
+        margin-bottom: 5px; /* Add space between icon and text */
+    }
+
+    .nav-header {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.8rem; /* Even smaller font size for very small screens */
+    }
+
+    header p {
+        font-size: 0.9rem; /* Even smaller font size for very small screens */
+    }
+
+    section h2 {
+        font-size: 1.3rem; /* Even smaller font size for very small screens */
+    }
+
+    .language-switcher button {
+        padding: 4px 8px; /* Smaller buttons for very small screens */
+        font-size: 0.9rem;
+    }
+}
+
+/* Cards Section */
+.cards {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 2rem;
+    color: #FF69B4;
+    margin-bottom: 1rem;
+}

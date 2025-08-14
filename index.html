@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/deer.png" alt="Logo" class="header-logo">
+            </div>
+            <div class="language-switcher">
+                <button id="lang-toggle" class="lang-btn">
+                    <i class="fas fa-globe"></i>
+                    <span class="lang-text">EN</span>
+                </button>
+            </div>
+            <div class="nav-links">
+                <a href="#about" data-lang="en">About Me</a>
+                <a href="#about" data-lang="ar" style="display: none;">عني</a>
+                <a href="#skills" data-lang="en">Skills</a>
+                <a href="#skills" data-lang="ar" style="display: none;">مهاراتي</a>
+                <a href="#languages" data-lang="en">Languages</a>
+                <a href="#languages" data-lang="ar" style="display: none;">اللغات</a>
+                <a href="#hobbies" data-lang="en">Hobbies</a>
+                <a href="#hobbies" data-lang="ar" style="display: none;">هواياتي</a>
+                <a href="#game" data-lang="en">My Game</a>
+                <a href="#game" data-lang="ar" style="display: none;">لعبتي</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 data-lang="en">Lama Mohammed <span class="sparkle">✨</span></h1>
+            <h1 data-lang="ar" style="display: none;">لمى محمد <span class="sparkle">✨</span></h1>
+            <p class="subtitle" data-lang="en">Computer Science Student & Aspiring Developer</p>
+            <p class="subtitle" data-lang="ar" style="display: none;">طالبة علوم حاسوب ومطورة طموحة</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section id="about" class="glass-card">
+            <h2 data-lang="en">About Me</h2>
+            <h2 data-lang="ar" style="display: none;">عني</h2>
+            <p data-lang="en">I'm passionate about creating beautiful and functional applications.</p>
+            <p data-lang="ar" style="display: none;">أنا شغوفة بإنشاء تطبيقات جميلة وعملية.</p>
+        </section>
+
+        <section id="skills" class="glass-card">
+            <h2 data-lang="en">My Skills</h2>
+            <h2 data-lang="ar" style="display: none;">مهاراتي</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fab fa-java"></i>
+                    <span>Java</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-cuttlefish"></i>
+                    <span>C#</span>
+                </div>
+                <!-- يمكنك إضافة المزيد من المهارات هنا -->
+            </div>
+        </section>
+
+        <section id="languages" class="glass-card">
+            <h2 data-lang="en">Languages I Speak</h2>
+            <h2 data-lang="ar" style="display: none;">اللغات التي أتحدثها</h2>
+            <div class="languages-grid">
+                <div class="language-item">
+                    <span data-lang="en">English</span>
+                    <span data-lang="ar" style="display: none;">الإنجليزية</span>
+                </div>
+                <div class="language-item">
+                    <span data-lang="en">Arabic</span>
+                    <span data-lang="ar" style="display: none;">العربية</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies" class="glass-card">
+            <h2 data-lang="en">My Hobbies</h2>
+            <h2 data-lang="ar" style="display: none;">هواياتي</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-item">
+                    <i class="fas fa-paint-brush"></i>
+                    <span data-lang="en">Nails Art</span>
+                    <span data-lang="ar" style="display: none;">فن الأظافر</span>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-book-reader"></i>
+                    <span data-lang="en">Reading</span>
+                    <span data-lang="ar" style="display: none;">القراءة</span>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-gamepad"></i>
+                    <span data-lang="en">Gaming</span>
+                    <span data-lang="ar" style="display: none;">الألعاب</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="game" class="glass-card">
+            <h2 data-lang="en">My Game</h2>
+            <h2 data-lang="ar" style="display: none;">لعبتي</h2>
+            <a href="https://sharemygame.com/@delicateflower/rocket-game" target="_blank" class="game-link">
+                <span data-lang="en">Play My Game</span>
+                <span data-lang="ar" style="display: none;">العب لعبتي</span>
+            </a>
+        </section>
+    </main>
+
+    <footer class="glass-card">
+        <p>© 2024 Lama Mohammed. Made with 💖</p>
+    </footer>
+
+    <!-- Background Spheres -->
+    <div class="background">
+        <div class="gradient-sphere"></div>
+        <div class="gradient-sphere"></div>
+        <div class="gradient-sphere"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

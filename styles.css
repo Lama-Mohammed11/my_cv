@@ -1,0 +1,381 @@
+/* تعريف المتغيرات الأساسية للألوان والقيم المتكررة */
+:root {
+    --primary-color: #ff8fab;
+    --secondary-color: #ffc2d1;
+    --accent-color: #ff4d6d;
+    --text-color: #4a4a4a;
+    --background-color: #f5f6fa;
+    --section-padding: 6rem 0;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.18);
+}
+
+/* إعادة تعيين التنسيقات الافتراضية لجميع العناصر */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* التنسيقات العامة لجسم الصفحة */
+body {
+    /* تعريف الخط الأساسي وألوان الخلفية */
+    font-family: 'Tajawal', sans-serif;
+    color: var(--text-color);
+    /* خلفية متدرجة للصفحة */
+    background: linear-gradient(135deg, #fce8f3 0%, #fff0f3 100%);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body {
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* تنسيقات القائمة العلوية الثابتة */
+.sticky-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--glass-border);
+    z-index: 1000;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* تنسيقات القائمة العلوية الثابتة */
+.glass-nav {
+    /* تثبيت القائمة في أعلى الصفحة */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* تأثير شفاف زجاجي */
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    /* ظل وحدود */
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 0.5rem 2rem;
+}
+
+/* تنسيقات زر تبديل اللغة */
+.language-switcher {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.lang-btn {
+    /* تنسيق شكل الزر */
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 20px;
+    /* خلفية زجاجية */
+    background: var(--glass-bg);
+    color: var(--accent-color);
+    cursor: pointer;
+    /* تأثيرات حركية عند التحويم */
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    /* خلفية زجاجية */
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--glass-border);
+    min-width: 80px;
+    justify-content: center;
+}
+
+.lang-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.2);
+    background: var(--accent-color);
+    color: white;
+}
+
+.lang-btn i {
+    font-size: 1.1rem;
+}
+
+.nav-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5rem 0;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--accent-color);
+    transition: transform 0.3s ease;
+}
+
+.header-logo:hover {
+    transform: scale(1.1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+main {
+    margin-top: 80px;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-2px);
+    color: var(--primary-color);
+}
+
+.section-padding {
+    padding: 4rem 2rem;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--accent-color);
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.timeline-item:hover {
+    transform: translateY(-5px);
+}
+
+/* تأثيرات حركية */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* تنسيقات للشاشات الصغيرة */
+@media (max-width: 768px) {
+    /* تعديلات التخطيط للأجهزة المحمولة */
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .section-padding {
+        padding: 3rem 1rem;
+    }
+    
+    .glass-card {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .header-logo {
+        width: 38px;
+        height: 38px;
+    }
+
+    .lang-btn span {
+        display: none;
+    }
+    
+    .lang-btn {
+        padding: 0.5rem;
+    }
+}
+
+/* تنسيقات قسم البطل (Hero) */
+.hero {
+    /* تباعد عن القائمة العلوية */
+    padding-top: 120px;
+    /* توسيط المحتوى */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+.hero-content .subtitle {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin-top: 0.5rem;
+}
+
+.sparkle {
+    display: inline-block;
+    animation: sparkle 1.5s infinite;
+}
+
+/* تأثيرات حركية */
+@keyframes sparkle {
+    /* تأثير وميض للرمز ✨ */
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    padding: 1.5rem;
+}
+
+.hobby-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.hobby-item i {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    transition: transform 0.3s ease;
+}
+
+.hobby-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 77, 109, 0.15);
+}
+
+.hobby-item:hover i {
+    transform: scale(1.2);
+}
+
+/* تنسيقات البطاقات الزجاجية */
+.glass-card {
+    /* خلفية شفافة مع تأثير ضبابي */
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    /* حدود وظلال */
+    border: 1px solid var(--glass-border);
+    border-radius: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* تنسيقات الفوتر */
+footer.glass-card {
+    /* توسيط محتوى التذييل */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.lang-text {
+    margin-left: 0.5rem;
+}
